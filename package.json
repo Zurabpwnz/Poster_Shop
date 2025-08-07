@@ -25,7 +25,7 @@
     "vue-resource": "^1.5.1"
   },
   "devDependencies": {
-    "eslint": "~5.5.0",
+    "eslint": "~9.32.0",
     "nodemon": "~1.18.9",
     "reload": "~2.3.1"
   }
